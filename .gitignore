@@ -1,0 +1,14 @@
+# Ignore dataset folder
+Electric_Vehicle_Population_Data/
+
+# Ignore virtual environment
+venv/
+
+# Ignore large files
+*.csv
+*.zip
+*.pkl
+*.h5
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
